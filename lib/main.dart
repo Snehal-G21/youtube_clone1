@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
       ),
       initialRoute: '/' , routes: {
         '/' : (context)=> HomeScreen(),
-        '/videoPlayerScreen' : (context)=> VideoPlayerscreen(),
+        '/videoPlayerScreen' : (context)=> Videoplayerscreen(),
       },
     );
   }

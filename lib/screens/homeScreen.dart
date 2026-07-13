@@ -1,3 +1,5 @@
+// ignore_for_file: file_names
+
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -62,7 +64,7 @@ class _HomeScreenState extends State<HomeScreen> {
               shape: BoxShape.circle,
               image: const DecorationImage(
                 image: NetworkImage(
-                  "https://yt3.ggpht.com/liohvwLzjjW8I6uSwIm26f9NV8ddUou9vVPBOCud84CKiqzZGWawxVftdUV4K4_HQb3ToSyEYw=s108-c-k-c0x00ffffff-no-rj",
+                  "https://yt3.ggpht.com/hL4_6TXgK_FlEPGxHxjOmThfKaRnn-7TZDM2dy4XaEQ-5phtJRLuZ8fVGKIEF-A63t4KPyvfOw=s108-c-k-c0x00ffffff-no-rj",
                 ),
               ),
             ),
